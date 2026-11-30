@@ -1,0 +1,10 @@
+/target/
+/bin/
+*.class
+.env
+*.log
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
