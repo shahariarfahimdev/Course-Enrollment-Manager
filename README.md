@@ -20,3 +20,6 @@ The database is `course_enrollment_demo` on localhost port 3306. All sample reco
 Java, JavaFX, JDBC, MySQL, Maven.
 
 The original coursework interface was demonstrated in Eclipse. This portable adaptation has not yet been integration-tested against MySQL. It is a desktop application, not a GitHub Pages website.
+
+<img width="427" height="471" alt="11" src="https://github.com/user-attachments/assets/e3766561-4984-4755-8fb0-e1f6fab21589" />
+<img width="867" height="656" alt="Course-Enrollment-Manager" src="https://github.com/user-attachments/assets/ea617f1a-68f6-49a0-bf92-778f63bdb690" />
