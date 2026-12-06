@@ -23,3 +23,9 @@ The original coursework interface was demonstrated in Eclipse. This portable ada
 
 <img width="427" height="471" alt="11" src="https://github.com/user-attachments/assets/e3766561-4984-4755-8fb0-e1f6fab21589" />
 <img width="867" height="656" alt="Course-Enrollment-Manager" src="https://github.com/user-attachments/assets/ea617f1a-68f6-49a0-bf92-778f63bdb690" />
+
+## Portfolio navigation
+
+**Applied development · Project 10 of 27.** JavaFX enrollment management with MySQL.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
